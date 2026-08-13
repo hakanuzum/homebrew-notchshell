@@ -1,7 +1,7 @@
 # homebrew-notchshell
 
-Homebrew tap for [Notchshell](https://github.com/hakanuzum/notchshell), a
-quake-style drop-down terminal for macOS.
+Homebrew tap for [Notchshell](https://github.com/hakanuzum/notchshell). One
+hotkey — the terminal is already open.
 
 ```sh
 brew tap hakanuzum/notchshell
