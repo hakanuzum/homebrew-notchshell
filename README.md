@@ -5,16 +5,16 @@ quake-style drop-down terminal for macOS.
 
 ```sh
 brew tap hakanuzum/notchshell
+brew trust hakanuzum/notchshell
 brew install --cask notchshell
 ```
 
-Or in one line:
-
-```sh
-brew install --cask hakanuzum/notchshell/notchshell
-```
-
 Requires macOS 14 (Sonoma) or later on Apple silicon.
+
+The `brew trust` step is not specific to this tap: since Homebrew 6.0 every tap
+outside `homebrew/core` and `homebrew/cask` has to be trusted once before its
+casks will load. Trust is recorded by name, so it survives version bumps — you
+only do it once.
 
 ## Updating
 
