@@ -5,7 +5,7 @@ cask "notchshell" do
   url "https://github.com/hakanuzum/notchshell/releases/download/v#{version}/Notchshell-#{version}.dmg",
       verified: "github.com/hakanuzum/notchshell/"
   name "Notchshell"
-  desc "Quake-style drop-down terminal"
+  desc "One hotkey — the terminal is already open"
   homepage "https://github.com/hakanuzum/notchshell"
 
   livecheck do
