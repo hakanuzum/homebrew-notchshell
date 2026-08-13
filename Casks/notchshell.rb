@@ -5,7 +5,7 @@ cask "notchshell" do
   url "https://github.com/hakanuzum/notchshell/releases/download/v#{version}/Notchshell-#{version}.dmg",
       verified: "github.com/hakanuzum/notchshell/"
   name "Notchshell"
-  desc "Quake-style drop-down terminal for macOS"
+  desc "Quake-style drop-down terminal"
   homepage "https://github.com/hakanuzum/notchshell"
 
   livecheck do
@@ -15,8 +15,7 @@ cask "notchshell" do
 
   # Sparkle updates the app in place; leave `brew upgrade` out of that fight.
   auto_updates true
-
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "Notchshell.app"
@@ -34,6 +33,7 @@ cask "notchshell" do
   uninstall quit: "com.notchshell.app"
 
   zap trash: [
+    "/usr/local/bin/notchshell",
     "~/.config/notchshell",
     "~/.local/bin/notchshell",
     "~/.local/share/notchshell",
@@ -44,6 +44,5 @@ cask "notchshell" do
     "~/Library/HTTPStorages/com.notchshell.app.binarycookies",
     "~/Library/Preferences/com.notchshell.app.plist",
     "~/Library/Saved Application State/com.notchshell.app.savedState",
-    "/usr/local/bin/notchshell",
   ]
 end
