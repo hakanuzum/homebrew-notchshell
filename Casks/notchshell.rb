@@ -1,6 +1,6 @@
 cask "notchshell" do
-  version "0.6.5"
-  sha256 "f9a702ec798fd95bb8d57686572f25fdb20458552f10a5705ee98a623b145b81"
+  version "0.7.0"
+  sha256 "b49c0341de2fcd43824dc0c9dd7b83677454ae03c59ca1f57211e595ecec991d"
 
   url "https://github.com/hakanuzum/notchshell/releases/download/v#{version}/Notchshell-#{version}.dmg",
       verified: "github.com/hakanuzum/notchshell/"
